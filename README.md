@@ -18,8 +18,8 @@
 | 1 | Vũ Thanh Phong | 202516219 | Nhóm trưởng |
 | 2 | Đoàn Ngọc Quang | 2015216233 | Thành viên |
 | 3 | Phạm Anh Quân | 202516226 | Thành viên |
-| 4 | Nguyễn Nam Thành | `[Điền MSSV]` | Thành viên |
-| 5 | Nguyễn Quang Minh | `[Điền MSSV]` | Thành viên |
+| 4 | Nguyễn Nam Thành | 202516260 | Thành viên |
+| 5 | Nguyễn Quang Minh | 202516177 | Thành viên |
 
 ---
 
