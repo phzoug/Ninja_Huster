@@ -1,4 +1,4 @@
-# Ninja Bến Mù — Ấn Tam Triều · Java 1.7
+# Ninja_Huster
 
 Game hành động 2D tiếng Việt chuyển từ bản HTML 1.4 sang **Java 21, Swing và Java2D**. Java chạy mô phỏng, điều khiển, chiến đấu, AI, giao diện, lưu và công cụ dev. Maven quản lý build và JUnit 5. Bản chạy dùng thư viện chuẩn của Java.
 
