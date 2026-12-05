@@ -1,22 +1,28 @@
 # Ninja_Huster
-ĐẠI HỌC BÁCH KHOA HÀ NỘI
 
-BÁO CÁO BÀI TẬP LỚN
-MÔN LẬP TRÌNH HƯỚNG ĐỐI TƯỢNG (OOP)
+**ĐẠI HỌC BÁCH KHOA HÀ NỘI**  
+**BÁO CÁO BÀI TẬP LỚN – MÔN LẬP TRÌNH HƯỚNG ĐỐI TƯỢNG (OOP)**
 
-1. Thông tin nhóm
-•	Tên đề tài: ....................................................
-•	Nhóm: ........................................................
-•	Mã lớp học: ................................................
-•	Giảng viên hướng dẫn: ...............................
+---
 
-2. Danh sách thành viên
-STT	Họ và tên	MSSV	Vai trò
-1	Vũ  Thanh Phong	202516219	Nhóm trưởng
-2	Đoàn Ngọc Quang	2015216233	Thành viên
-3	Phạm Anh Quân	202516226	Thành viên
-4	Nguyễn Nam Thành		Thành viên
-5	Nguyễn Quang Minh		Thành viên
+### 1. Thông tin nhóm
+* **Tên đề tài:** Xây dựng game hành động 2D Ninja_Huster bằng Java
+* **Nhóm:** `[Điền tên/số nhóm]`
+* **Mã lớp học:** `[Điền mã lớp học]`
+* **Giảng viên hướng dẫn:** `[Điền tên giảng viên]`
+
+### 2. Danh sách thành viên
+
+| STT | Họ và tên | MSSV | Vai trò |
+| :---: | :--- | :---: | :---: |
+| 1 | Vũ Thanh Phong | 202516219 | Nhóm trưởng |
+| 2 | Đoàn Ngọc Quang | 2015216233 | Thành viên |
+| 3 | Phạm Anh Quân | 202516226 | Thành viên |
+| 4 | Nguyễn Nam Thành | `[Điền MSSV]` | Thành viên |
+| 5 | Nguyễn Quang Minh | `[Điền MSSV]` | Thành viên |
+
+---
+
 
 
 Game hành động 2D tiếng Việt chuyển từ bản HTML 1.4 sang **Java 21, Swing và Java2D**. Java chạy mô phỏng, điều khiển, chiến đấu, AI, giao diện, lưu và công cụ dev. Maven quản lý build và JUnit 5. Bản chạy dùng thư viện chuẩn của Java.
