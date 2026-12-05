@@ -7,9 +7,9 @@
 
 ### 1. Thông tin nhóm
 * **Tên đề tài:** Xây dựng game hành động 2D Ninja_Huster bằng Java
-* **Nhóm:** `[6]`
-* **Mã lớp học:** `[172865]`
-* **Giảng viên hướng dẫn:** `[Trần Nhật Hóa]`
+* **Nhóm:** `6`
+* **Mã lớp học:** `172865`
+* **Giảng viên hướng dẫn:** `Trần Nhật Hóa`
 
 ### 2. Danh sách thành viên
 
