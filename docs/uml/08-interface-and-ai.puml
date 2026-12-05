@@ -1,0 +1,28 @@
+@startuml
+title Giao diện pixel, phiên chơi và AI boss
+class GameWindow
+class UiGate
+class PixelSkin
+class GameCanvas
+class GameHud
+class GameSession
+class SessionTrace
+class Enemy
+class BossTactics
+class BossPatterns
+class "Enemy.Pattern" as Pattern
+class "Enemy.Cue" as Cue
+GameWindow *-- UiGate
+GameWindow *-- PixelSkin
+GameWindow *-- GameCanvas
+GameCanvas *-- GameHud
+GameHud --> PixelSkin
+GameHud ..> GameSession
+GameWindow --> GameSession
+GameSession *-- SessionTrace
+GameSession *-- Enemy
+Enemy *-- BossTactics
+BossTactics --> Pattern
+BossPatterns ..> Pattern
+Pattern ..> Cue
+@enduml

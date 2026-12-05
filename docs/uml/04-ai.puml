@@ -1,0 +1,36 @@
+@startuml
+title AI và boss
+class Enemy {
+  -state: State
+  -stage: int
+  +update()
+}
+class Boss {
+  Enemy.Boss
+}
+interface Strategy {
+  Enemy.Strategy
+  +pick(enemy,game)
+}
+class Pattern {
+  Enemy.Pattern
+}
+interface Action {
+  Enemy.Action
+  +execute()
+}
+class Factory {
+  Enemy.Factory
+  +spawn()
+}
+class BossPatterns {
+  +all()
+}
+Boss --|> Enemy
+Enemy --> Strategy
+Strategy ..> Pattern
+Pattern *-- Action
+Factory ..> Boss
+Factory ..> BossPatterns
+BossPatterns ..> Pattern
+@enduml

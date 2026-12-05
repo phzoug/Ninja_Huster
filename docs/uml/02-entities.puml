@@ -1,0 +1,36 @@
+@startuml
+title Nhân vật và thực thể
+interface Damageable {
+  +takeDamage(amount)
+  +alive()
+}
+abstract class Actor {
+  -health: double
+  -position: Vec
+  +heal(amount)
+  +moveTo(position)
+}
+class Player {
+  -state: State
+  +startAttack()
+}
+class Enemy {
+  -pattern: Pattern
+  +update(game,dt)
+}
+class Boss {
+  Enemy.Boss
+}
+class Hero {
+  Player.Hero
+}
+class Attack {
+  Player.Attack
+}
+Actor ..|> Damageable
+Player --|> Actor
+Enemy --|> Actor
+Boss --|> Enemy
+Player *-- Attack
+Player --> Hero
+@enduml

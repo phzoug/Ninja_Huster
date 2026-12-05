@@ -1,0 +1,37 @@
+@startuml
+title Developer Mode
+class GameWindow {
+  -lab: DeveloperLab
+}
+class DeveloperLab {
+  -original: GameSession
+  -session: GameSession
+  +command(line)
+}
+class GameSession {
+  +snapshot(atPlayer)
+}
+class Control {
+  DeveloperLab.Control
+}
+class LabRules {
+  GameSession.LabRules
+}
+class SaveStore {
+  +write(run)
+}
+class Factory {
+  Enemy.Factory
+}
+class WorldRenderer {
+  +draw(debug)
+}
+GameWindow *-- DeveloperLab
+DeveloperLab --> GameSession
+DeveloperLab *-- GameSession
+DeveloperLab *-- Control
+DeveloperLab *-- SaveStore
+GameSession *-- LabRules
+GameSession *-- Factory
+DeveloperLab ..> WorldRenderer
+@enduml

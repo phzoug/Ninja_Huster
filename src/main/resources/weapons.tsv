@@ -1,0 +1,27 @@
+sword	Kiếm	swordIcon	swordIcon		1	32	0.32	0.37	0.32	0.087	swing								0	0	0	Chém nhanh theo hướng đối mặt. Hợp với quái áp sát.		
+hammer	Búa mỏ	hammer	hammer	coast	3	24	0.16	0.76	0.55	0.205	hammer								0	0	0	Đánh chậm và gần. Phá thế thủ của Giáp Đỏ và gỡ chốt cầu.		
+bow	Cung bờ đê	bow	bow	cave	1			0.52	0.32	0.165	arrow								0	0	0	Bắn thẳng theo con trỏ hoặc hướng đối mặt. Chạm được quái đang bay cao.		
+axe	Rìu cán gỗ	axe	axe	gearAxe	2	29	-0.32	0.62	0.44	0.158	hammer								0	0	0	Quét rộng hai bên. Hợp khi quái nhỏ vây quanh.		
+spear	Thương tre	spear	spearHand	gearSpear	2	51	0.9	0.58	0.42	0.19	roll								0	0	0	Đâm xa theo một đường hẹp. Giữ khoảng cách để đánh.		
+wand	Trượng nước	wand	wandHand	gearWand	1			0.75	0.42	0.22	ice								0	0	0	Phóng một đốm nước làm chậm quái thường. Hợp khi cần cắt đà truy đuổi.		
+net	Vợt dây	netIcon	netIcon	gearNet	1	35	0.46	0.58	0.4	0.13	roll								0	0	0	Giữ quái thường tại chỗ trong chốc lát và kéo cú đang lao xuống sát đất.		
+club	Chùy gỗ	club	clubHand	trialGarden	1	26	-0.08	0.62	0.48	0.21	clack							scatter	0	0	0	Đẩy quái nhỏ ra xa và hủy đà của chúng. Có ích khi bị dồn sát mép.		
+whip	Roi dây	whip	whipHand	trialGarden	1	53	0.15	0.62	0.4	0.18	swing							pull	0	0	0	Tầm rộng. Kéo quái nhẹ về phía Nếp trong khoảng an toàn.		
+rapier	Kiếm mũi nhọn	rapier	rapierHand	trialRuins	1	41	0.88	0.43	0.31	0.095	swing							opening	0	0	0	Đâm vào đúng khoảng nghỉ gây thêm 2 sát thương. Đòn hẹp theo hướng ngắm.		
+sai	Đoản xoa	sai	saiHand	trialRuins	1	25	0.2	0.62	0.42	0.1	clack							parry	0	0	0	Đón và hất ngược một đường đạn trong lúc đánh. Tầm đánh gần.		
+fishing	Cần câu	fishing	fishing	sluice	0	0	1	0.69	0.45	0.29	roll							fish	0	0	0	Tới biển báo câu cá ở bến hoặc thác rồi bấm E. Cá đổi thành một phần cơm nắm.		
+fork	Chĩa ba	fork	forkHand	sluice	1	43	0.66	0.57	0.44	0.17	clack							waterside	0	0	0	Gây thêm 2 sát thương lên cá, ốc và sinh vật ở nước. Có thể đánh qua một ô nước.		
+ninjaku	Song côn	ninjaku	ninjakuHand	trialWorks	1	26	0.15	0.6	0.45	0.095	swing							double	0	0	0	Đánh hai nhịp liên tiếp. Giữ vị trí để nhịp thứ hai hẹp hơn chạm đích.		0.29
+pickaxe	Cuốc đá	pickaxe	pickaxe	trialWorks	2	27	0.52	0.71	0.51	0.25	stone							mining	0	0	0	Có thể cạy quặng ở hầm và xưởng bằng E. Phá được khiên của quái giáp cứng.		
+bigSword	Đại kiếm	bigSword	bigSwordHand	trialKiln	3	36	-1	1.05	0.72	0.43	hammer							circle	0	0	0	Lấy đà lâu rồi quét quanh thân. Trừng phạt nhóm quái quanh Nếp.		
+stick	Gậy đường đèo	stick	stickHand	trialKiln	1	29	0.55	0.57	0.35	0.115	roll							lunge	0	0	0	Nhích một bước theo hướng đánh rồi vung gậy. Có thể tiếp cận quãng ngắn.		
+book	Sách ấn	book	bookHand	trialCrypt	0	0	1	3.2	0.46	0.25	spirit							ward	0	0	0	Đặt ấn ở chân, chặn các viên đạn đi qua trong 2 giây. Ấn không chặn đòn áp sát hay vùng sát thương.		
+bone	Xương hồi	bone	boneHand	trialCrypt	1			0.88	0.39	0.19	arrow							return	0	0	0	Ném đi rồi bay trở về Nếp. Cùng một quái có thể trúng một lần mỗi lượt.		
+longSword	Kiếm Mạch Mây	longSword	longSwordHand	trialSky	1	37	0.12	0.55	0.37	0.14	swing							riposte	0	0	0	Sau khi lăn, nhát chém kế tiếp trong một giây rưỡi gây thêm 2 sát thương.		
+kunai	Phi đao	kunai	kunai	knifeQuest	1			0.37	0.26	0.083	swing	kunai	245	0.43	2				0	0	0	Ném nhanh theo một đường, xuyên tối đa hai mục tiêu. Tầm ngắn hơn cung.	Nhiệm vụ của cô Diều	
+stars	Phi tiêu ba cánh	stars	stars	starUnlocked	1			0.75	0.4	0.16	swing	stars	173	0.51	1	3	0.32		0	0	0	Ném ba phi tiêu tỏa quạt. Một mục tiêu chỉ nhận một phi tiêu mỗi lượt.	Rơi từ Chồn vàng ở Vườn Cọ Mật	
+twinBow	Cung sừng	twinBow	twinBow	twinBought	2			0.84	0.61	0.43	arrow	twinArrow	267	0.79	2				0	0	0	Kéo dây lâu rồi bắn một mũi xa và xuyên hai mục tiêu.	Quầy bà Sáu	
+ember	Ấn lửa	ember	ember	trialKiln	1			1.09	0.51	0.25	fire	fireShot	116	0.73					0	1	0	Phóng cầu lửa. Đòn thành công để lại một lượt bỏng chậm, boss chỉ chịu bỏng trong khoảng hở.	Lửa Lớn Lò Tro	
+frostSeal	Ấn băng	frostSeal	frostSeal	frostUnlocked	1			1.2	0.55	0.23	ice	windShot	165	0.6					0	0	1	Làm chậm quái thường và ngắt đà lao. Boss không bị đóng băng.	Hòm bí mật ở Đèo Chuông Gió	
+clayBomb	Hỏa cầu đất	clayBomb	clayBomb	bombBought	2			1.9	0.62	0.3	clack								1	0	0	Ném ở cự ly cố định, vòng sáng báo nơi nổ. Nếp cũng phải rời xa vùng nổ.	Quầy bà Sáu	
+moonSword	Kiếm trăng lưỡi cong	moonSword	moonSwordHand	trialSky	2	34	-0.14	1.12	0.63	0.38	swing							moon	0	0	0	Quét ngang rồi để lại sóng ngắn. Sóng và lưỡi chỉ đánh một lần lên cùng mục tiêu.	Rồng Lam Vực Mây	

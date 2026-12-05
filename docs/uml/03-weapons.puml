@@ -1,0 +1,41 @@
+@startuml
+title Vũ khí và chiến đấu
+abstract class Weapon {
+  -definition: Definition
+  -pose: WeaponPose
+  +attack(context)
+}
+interface Context {
+  Weapon.Context
+  +muzzle()
+  +projectile(shot)
+}
+class MeleeWeapon {
+  +attack(context)
+}
+class ProjectileWeapon {
+  +attack(context)
+}
+class UtilityWeapon {
+  +attack(context)
+}
+class Combat {
+  -shots: List
+  +impact()
+}
+class WeaponPose {
+  +transform()
+}
+class Projectile {
+  -velocity: Vec
+  +rotation()
+}
+MeleeWeapon --|> Weapon
+ProjectileWeapon --|> Weapon
+UtilityWeapon --|> Weapon
+Weapon ..> Context
+Combat ..> Context
+Combat *-- Projectile
+Weapon *-- WeaponPose
+Projectile --> Weapon
+@enduml
