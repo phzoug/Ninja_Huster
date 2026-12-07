@@ -1,4 +1,28 @@
-# Ninja Bến Mù — Ấn Tam Triều · Java 1.7
+# Ninja_Huster
+
+**ĐẠI HỌC BÁCH KHOA HÀ NỘI**  
+**BÁO CÁO BÀI TẬP LỚN - MÔN LẬP TRÌNH HƯỚNG ĐỐI TƯỢNG (OOP)**
+
+---
+
+## 1. Thông tin nhóm
+
+* **Tên đề tài:** Ninja_Huster
+* **Nhóm:** 06
+* **Mã lớp học:** 172865
+* **Giảng viên hướng dẫn:** Trần Nhật Hóa
+
+## 2. Danh sách thành viên
+
+| STT | Họ và tên | MSSV | Vai trò |
+| :---: | :--- | :---: | :--- |
+| 1 | Vũ Thanh Phong | 202516219 | Nhóm trưởng |
+| 2 | Đoàn Ngọc Quang | 2015216233 | Thành viên |
+| 3 | Phạm Anh Quân | 202516226 | Thành viên |
+| 4 | Nguyễn Nam Thành | 202516260 | Thành viên |
+| 5 | Nguyễn Đoàn Quang Minh | 202516177 | Thành viên |
+
+
 
 Game hành động 2D tiếng Việt chuyển từ bản HTML 1.4 sang **Java 21, Swing và Java2D**. Java chạy mô phỏng, điều khiển, chiến đấu, AI, giao diện, lưu và công cụ dev. Maven quản lý build và JUnit 5. Bản chạy dùng thư viện chuẩn của Java.
 
