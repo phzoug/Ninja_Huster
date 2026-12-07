@@ -1,0 +1,16 @@
+quay	Bến Mù	quay	36	24	10	15	#152429	0.08	Căn cứ trinh sát dưới làn sương. Bà Mây giữ thư điều tra và thuật Tức Thanh.	
+grove	Rừng Lau Xám	grove	41	27	4	15	#172f13	0.06	Ông Tre giữ đường của người đưa tin. Dấu nhận dạng của hắn mở đường tới đầm.	letter
+marsh	Đầm Mật Hiệu	marsh	40	27	4	15	#103a48	0.2	Các mạch đèn truyền lệnh cổ. Thứ tự từng bị đảo để dụ cả hai tộc tới tháp.	grove
+tower	Tháp Tam Triều	tower	35	25	17	21	#172d3e	0.17	Ếch Già thi hành lệnh niêm tháp. Lá thư của bà Mây yêu cầu hắn đối chiếu mệnh lệnh.	marsh
+coast	Bờ Cồn Mực	coast	43	26	4	15	#694821	0.075	Bến cạn từng chuyển mực niêm lệnh. Mực Rêu giữ lối đến xưởng làm giả dấu.	ended
+cave	Hầm Xích Lô	cave	43	27	4	15	#211a2d	0.2	Giáp Đỏ nhận lệnh phong hầm. Bên kia hầm còn đường gió lên trạm canh.	coast
+peak	Đèo Chuông Gió	peak	42	27	5	17	#2f4c5f	0.105	Thần Gió giữ đường lên đài. Chuông ngân đúng nhịp sẽ làm sáng mạng tín hiệu.	cave
+archive	Nhà Sổ Mật	archive	28	20	13	16	#52391d	0.05	Ông Mực điều phối điều tra. Thu hai chứng cứ từ kho mực và mộ đèn trước khi lên đài.	letter
+garden	Vườn Mật Phù	garden	41	26	4	16	#3b6925	0.06	Chồn Chúa bảo vệ kho bùa của người đưa tin. Hòm mồi là lớp bảo vệ cũ còn hoạt động.	
+ruins	Bia Ấn Cổ	ruins	40	25	4	16	#303a28	0.17	Độc Nhãn phân biệt người ra lệnh bằng nhịp sáo. Bia ghi điều khoản tam tộc cùng giữ nước.	grove
+falls	Thác Trầm Vũ	falls	43	25	4	15	#254e57	0.07	Van ở bờ đông mở đường điều tra tới kho mực. Đây từng là lối tiếp tế của Trầm Vũ.	marsh
+works	Kho Mực Ngầm	works	42	25	4	15	#263748	0.2	Dấu khuôn đúc độc lập còn nguyên. Khối Nhầy bám vào máng mực bị bỏ lại.	sluice
+kiln	Lò Hỏa Ấn	kiln	43	26	4	15	#6e3627	0.17	Lửa Lớn được nuôi để nung ấn. Việc bỏ lò giữa đêm đã làm các mạch nhiệt mất kiểm soát.	cave
+crypt	Mộ Đèn Trắng	crypt	41	26	4	17	#29314c	0.22	Một bản lệnh gốc còn trong hầm. Bóng Trắng giữ ký ức của người từng chôn nó.	peak
+sky	Đài Thiên Ấn	sky	43	27	4	17	#354762	0.06	Rồng Lam đòi người mang dấu đưa ra bằng chứng trước khi quyết định công bố hay niêm giữ.	fiveTrials
+training	Sân Tập Tam Tộc	archive	32	20	15	10	#251f2a	0.13	Đấu trường kiểm thử	dev

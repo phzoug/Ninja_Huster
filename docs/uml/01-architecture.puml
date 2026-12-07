@@ -1,0 +1,40 @@
+@startuml
+title Kiến trúc tổng thể
+class Main {
+  +main(args)
+}
+class GameWindow {
+  -active: GameSession
+  -frameStep()
+}
+class GameCanvas {
+  +paintComponent()
+}
+class WorldRenderer {
+  +draw()
+}
+class GameSession {
+  +update(dt,input)
+}
+class Content {
+  -registries
+}
+class Registry {
+  +get(id)
+}
+class WorldMap {
+  +slide()
+}
+class SaveStore {
+  +write(run)
+}
+Main ..> GameWindow
+GameWindow *-- GameCanvas
+GameWindow --> GameSession
+GameCanvas *-- WorldRenderer
+WorldRenderer ..> GameSession
+GameSession o-- Content
+GameSession --> WorldMap
+GameSession --> SaveStore
+Content *-- Registry
+@enduml

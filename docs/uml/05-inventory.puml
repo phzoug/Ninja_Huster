@@ -1,0 +1,33 @@
+@startuml
+title Vật phẩm và tiến trình
+class GameSession {
+  +grant(id,quantity)
+  +equip(id)
+}
+class Inventory {
+  -coins: int
+  -rations: int
+  +spend(cost)
+}
+class Progress {
+  -flags: Set
+  +allows(gate)
+}
+class Pickup {
+  GameSession.Pickup
+}
+class QuestController {
+  +interact(site)
+}
+class SaveStore {
+  +write(run)
+  +read()
+}
+GameSession *-- Inventory
+GameSession *-- Progress
+GameSession *-- Pickup
+GameSession *-- QuestController
+GameSession --> SaveStore
+QuestController ..> Progress
+SaveStore ..> Inventory
+@enduml

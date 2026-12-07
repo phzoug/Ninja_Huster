@@ -1,0 +1,44 @@
+bat	Dơi xanh	2	5	112	0		flank	1				
+reed	Tre con	3	6	100	0		pounce	0				
+lantern	Đèn lạc	2	6	126	0		beam	1				
+bamboo	Ông Tre Gác Đê	10	14	116	1	grove	pounce	0		Ông Tre từng mở tuyến đưa tin cho Lau Xám. Hắn chỉ nhận người vượt qua được nhịp gác.		
+frog	Ếch Già Giữ Nước	13	13	132	1	tower	pounce	0		Ếch Già giữ cửa xả từ Mùa Triều Đen. Con dấu giả buộc nó ngưng chia nước.		
+mollusc	Ốc vỏ	3	6	78	0		tank	0				
+axolot	Kỳ giông	3	6	114	0		beam	1				
+mole	Chuột chũi	3	6	93	0		bounce	0				
+skull	Sọ đá	3	6	103	0		pollen	0				
+owl	Cú đèo	3	6	112	0		flank	1				
+squid	Mực Rêu Canh Cồn	13	17	128	1	coast	pounce	1	Né các luồng sóng. Đến gần khi Mực Rêu ngừng phun nước.	Mực Rêu giữ bến nhận mực. Vệt đỏ trên lưng nó dẫn về xưởng đóng ấn.		
+samurai	Giáp Đỏ Gác Hầm	14	13	116	1	cave	pounce	0	Lách khỏi đường chém. Búa phá được thế thủ, sáo làm giáp chững lại.	Giáp Đỏ là hộ vệ Xích Lô cuối cùng ở lại hầm. Anh giữ lối thoát cho thợ lò.		
+tengu	Thần Gió Xanh	15	14	132	1	peak	pounce	1	Chờ Thần Gió hạ xuống hoặc dùng cung bắn khi ông lượn trên cao.	Thần Gió canh chuông báo lũ. Nó đánh trước khi giao quyền tiếp tín cho người lạ.		
+bear	Gấu giữ mật	4	6	110	0		tank	0	Chặn đường rồi quét ngang. Lách ra sau hoặc dùng búa.			
+beast	Thú rêu	3	6	110	0		pounce	0	Lùi lấy đà rồi bổ qua khoảng hở.			
+butterfly	Bướm phấn	2	6	110	0		pollen	1	Bay vòng và để lại phấn ở vị trí cũ.			
+cyclope	Độc nhãn nhỏ	4	6	110	0		beam	0	Ngắm một đường hẹp, đứng yên trước khi bắn.			
+dragonling	Rồng con	3	6	110	0		kite	1	Vờn ở cự ly vừa và nhả đốm lửa theo nhịp.			
+eye	Mắt nổi	2	6	110	0		beam	1	Trôi qua nước, bắn tia thẳng nhanh hơn Độc nhãn.			
+fish	Cá vòm	2	6	110	0		current	1	Lướt theo một đường nước, tránh lên bờ lâu.			
+flame	Đốm lửa	2	6	110	0		orbit	1	Vờn quanh người chơi và để lại một đốm lửa khi rút.			
+raccoon	Chồn mặt nạ	3	6	110	0		thief	0	Áp sát nhanh rồi lùi. Đòn trúng có thể làm rơi một xu.			
+octopus	Bạch tuộc	3	6	110	0		current	1	Vọt theo đường ngang rồi phun mực ngắn.			
+octogreen	Bạch tuộc rêu	3	6	110	0		shield	1	Co mình chắn đòn, sau đó tỏa nước sang hai bên.			
+trex	Thằn lằn cổ	5	6	110	0		tank	0	Bước nặng và dậm rộng. Có khoảng nghỉ dài sau đòn.			
+heartling	Tim mầm	2	6	110	0		support	0	Tìm đồng loại bị thương để hồi sức cho chúng.			
+kappa	Hà đồng	4	6	110	0		shield	0	Giữ mai quay về phía người chơi rồi phản công.			
+larva	Sâu kén	3	6	110	0		trail	0	Bò ngang và để lại vệt nhựa.			
+lizard	Thằn lằn cát	2	6	110	0		flank	0	Tạt ngang rồi lao từ bên sườn.			
+mouse	Chuột kho	2	6	110	0		thief	0	Chạy vụt đến túi đồ rồi quay đầu.			
+mushroom	Nấm phấn	3	6	110	0		pollen	0	Bám gốc và phun một vòng bào tử.			
+panda	Gấu trúc	4	6	110	0		support	0	Giữ vị trí gần đồng loại và hồi sức theo nhịp chậm.			
+reptile	Thạch sùng đá	4	6	110	0		flank	0	Đổi hướng ở cự ly gần và lướt dọc chân tường.			
+slime	Nhầy nước	2	6	110	0		bounce	0	Dồn mình rồi nảy tới chỗ người chơi vừa đứng.			
+snake	Rắn cỏ	3	6	110	0		coil	0	Cuộn lại, báo hướng lao và lệch đòn nếu người chơi đổi trục.			
+spider	Nhện đỏ	3	6	110	0		trail	0	Để lại vệt giăng tơ rồi chạy vòng.			
+spirit	Bóng đèn	3	6	110	0		veil	1	Ẩn mình khi tiếp cận. Tiếng sáo khiến bóng lộ ra.			
+goldRaccoon	Chồn vàng	3	6	110	0		treasure	0	Chạy khỏi người chơi. Đánh bại để nhận thêm xu.			
+cyclops	Độc Nhãn Canh Bia	14	15	135	1	trialRuins	pounce	0	Lách khỏi tia quét. Thổi sáo để làm Độc Nhãn khựng khi đang ngắm.	Độc Nhãn gìn giữ điều khoản chia nước. Tiếng sáo dừng đòn quét khi đối chiếu ấn.	gemEye	9
+raccoonBoss	Chồn Chúa Giữ Kho	14	15	120	1	trialGarden	pounce	0	Quan sát dấu chân và né khỏi hòm đang nứt. Chồn Chúa sơ hở sau cú vồ.	Chồn Chúa canh kho bùa Lau Xám. Hòm mồi vẫn dùng để thử người đưa thư.	key	11
+slimeBoss	Khối Nhầy Bể Lọc	16	16	135	1	trialWorks	pounce	0	Ở nửa thanh sinh lực, khối nhầy tách nhánh. Dọn các mảnh nhầy để lớp chắn tan.	Khối Nhầy sinh ra trong máng mực bị bỏ lại sau đêm đóng ấn giả.	waterJar	10
+flameBoss	Lửa Lớn Lò Tro	15	15	139	1	trialKiln	pounce	0	Luân phiên chạy giữa các vùng nguội. Đánh vào lúc ngọn lửa hạ thấp.	Lửa Lớn giữ nhiệt cho lò Xích Lô. Đội thợ sơ tán đã bỏ lại van dẫn nhiệt.	gemFire	12
+spiritBoss	Bóng Trắng Mộ Đèn	15	14	128	1	trialCrypt	pounce	0	Đi qua khoảng trống giữa các bóng. Tiếng sáo hé ra thân thật sớm hơn.	Bóng Trắng lặp lại đêm một nhân chứng giấu bản lệnh chưa niêm.	scrollMist	12
+dragonBoss	Rồng Lam Vực Mây	22	16	144	1	trialSky	pounce	1	Nhắm vào đầu rồng. Cung chạm được lúc bay, các vũ khí khác có khoảng đánh khi rồng hạ thấp.	Rồng Lam chỉ nhường quyền mở đài cho người thu đủ lời chứng của ba tộc.	skySeal	18

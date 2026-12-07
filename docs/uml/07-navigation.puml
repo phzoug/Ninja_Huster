@@ -1,0 +1,33 @@
+@startuml
+title Theo dõi nhiệm vụ và tìm đường
+class GameSession
+class GameWindow
+class QuestController
+class QuestTracker {
+  +objective()
+  +locate(objective)
+}
+class NavigationSystem {
+  +refresh(clock, enabled)
+}
+class Content
+class WorldGraph {
+  +route(session, destination, target, radius)
+}
+class NavGrid {
+  +path(start, target, radius)
+}
+class NavigationRenderer
+class WorldMapView
+class WorldMap
+GameSession *-- NavigationSystem
+NavigationSystem *-- QuestTracker
+WorldGraph ..> QuestController : điều kiện dùng cổng
+Content *-- WorldGraph
+WorldGraph *-- NavGrid
+NavGrid --> WorldMap : kiểm tra va chạm
+NavigationSystem ..> WorldGraph
+NavigationRenderer ..> NavigationSystem
+WorldMapView ..> WorldGraph
+GameWindow --> GameSession
+@enduml
